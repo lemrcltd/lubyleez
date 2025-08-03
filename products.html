@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Lubylee'z Ltd</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #fff8f0;
+      color: #333;
+    }
+    header, nav, footer {
+      text-align: center;
+      padding: 1.5rem;
+    }
+    header {
+      background-color: #d14d72;
+      color: white;
+    }
+    nav {
+      background: #f8d7da;
+    }
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    .section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 2rem;
+    }
+    .product {
+      background: white;
+      border: 1px solid #ccc;
+      padding: 1rem;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .product img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Our Products</h1>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <section class="section">
+    <h2>Browse Our Collection</h2>
+    <p>Explore our range of handmade apparel and accessories—created with premium materials and original designs. New items added regularly!</p>
+    <div class="products">
+      <div class="product">
+        <img src="A_photograph_on_an_e-commerce_product_page_display.png" alt="Custom T-shirt">
+        <h3>Personalised T-Shirt</h3>
+        <p>Choose size, colour, and design. Custom prints made just for you.</p>
+      </div>
+      <div class="product">
+        <img src="A_photograph_showcases_a_cream-colored_canvas_tote.png" alt="Tote Bag">
+        <h3>Printed Tote Bag</h3>
+        <p>Stylish and sturdy bags for everyday use—design your own or choose from ours.</p>
+      </div>
+      <div class="product">
+        <img src="A_photograph_showcases_a_gift_set_bundle_arranged_.png" alt="Gift Set">
+        <h3>Gift Set Bundle</h3>
+        <p>A thoughtful mix of items ideal for birthdays, holidays, and special events.</p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    &copy; 2025 Lubylee'z Ltd. All rights reserved.
+  </footer>
+</body>
+</html>
